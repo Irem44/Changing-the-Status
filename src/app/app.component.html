@@ -1,5 +1,6 @@
-<form [formGroup]="frm" (ngSubmit)="onSubmit(frm.value)">
+<!-- <form [formGroup]="frm" (ngSubmit)="onSubmit(frm.value)">
   <input type="text" placeholder="Name" formControlName="name" /><br />
+
   <input type="text" placeholder="surname" formControlName="surname" /><br />
   <input type="email" placeholder="Email" formControlName="email" /><br />
   <div formGroupName="address">
@@ -25,4 +26,5 @@ MarkAsAllTouched:{{ frm.get("address").touched }} <br /><br />
 MarkAsAllTouchedCity:{{ frm.get("address").get("city").touched }} <br /><br />
 
 MarkAsUntouched:{{ frm.touched }} <br /><br />
-MarkAsPristin:{{ frm.touched }} <br /><br />
+MarkAsPristin:{{ frm.touched }} <br /><br /> -->
+<app-validations></app-validations>

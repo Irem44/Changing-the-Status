@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
-import { RouterOutlet } from '@angular/router';
+
+import { ValidationsComponent } from './components/validations/validations.component';
 
 @Component({
   selector: 'app-root',
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, ValidationsComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss',
 })
